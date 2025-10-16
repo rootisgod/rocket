@@ -1,0 +1,8 @@
+# gem install sqlite3 httparty nokogiri
+
+source "https://rubygems.org"
+
+gem "sqlite3"
+gem "httparty"
+gem "httparty"
+gem "nokogiri"
