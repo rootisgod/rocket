@@ -98,7 +98,7 @@ class WebpageScraper
 end
 
 # Test the scraper
-test_url = 'https://example.com' # Replace with your test URL (e.g., 'https://www.rootisgod.com')
+test_url = 'https://draft.rootisgod.com/2022/Creating-Workers-In-Octopus-Deploy-Using-KIND-to-Create-Local-K8S-Clusters/' # Replace with your test URL (e.g., 'https://www.rootisgod.com')
 scraper = WebpageScraper.new(test_url, db)
 
 puts "Testing webpage scraping and storage..."
